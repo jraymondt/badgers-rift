@@ -175,3 +175,7 @@ If you have anything to add hit me up at [james@jraymondt.com](mailto:james@jray
 ## why not some music dad would hate, but maybe like too. I don't know, you're telling the story!
 
 <iframe title="deezer-widget" src="https://widget.deezer.com/widget/dark/playlist/15958911963" width="100%" height="320" frameborder="0" allowtransparency="true" allow="encrypted-media; clipboard-write"></iframe>
+
+## Thank you for everyone who turned up and helped, Grandma and the Family especially.
+
+Love James
