@@ -2,18 +2,116 @@
 title: don't grumble, give a whistle
 description: people can see you simle on the phone
 pubDate: 2026-12-01
-heroImage: '/img/2026/sprite.png'
+heroImage: '/img/2026/dad-dean-dead.jpg'
 tags:
   - not-coming-in
   - daily-reflection
   - grief
   - confusion
   - enter-bardo
+  - wombles
+  - wabi-sabi
+  - Dean Morris
+  - DON QUIXOTE
+
 ---
 
 ## fathers final fantasy as told by womble junior
 
-### this is more or less what I tried to read out yesterday
+Of course I had to get this out of my system at 01:16 shortly before I have to get up before work, but it has been burning a whole in me, much like it burnt something inside me my whole life, as I am sure it did him. I am releived he is at rest now.
+
+That won't stop my way of dealing with it, which is some silliness, sadness and love.
+
+![fourdean](/img/2026/ddd0.jpg)
+
+![fourdean](/img/2026/dd09.jpg)
+
+### title: "Out Amongst the Walking Wombles" written by womble-junior
+
+```
+It's you, me,
+and an old singular croc on every stop.
+Should have got off at Melthman,
+instead we're paying full price
+at the Second Ave prosciutto shop.
+
+It took a lifetime of searching
+only to find it on our doorstep.
+Sure, it's a bit warm,
+nothing the 10,000 day rule can't fix,
+and enough hot English condiment
+to send us into orbit.
+
+One of my biggest mistakes
+is trying to construct sentences.
+They don't make sense,
+and I owe that amazing trait
+to you, and me,
+and him-womble.
+
+**DEAN "DON QUIXOTE" MORRIS**
+ *An inspiration to many.*
+ *A soul mended in gold;*
+ *The living spirit of wabi-sabi.*
+ ```
+### some more pictorial evidence of the dad known as a human soul:
+
+![fourdean](/img/2026/ddd21.jpg)
+
+
+![fourdean](/img/2026/ddd23.jpg)
+
+## photographs aye?
+
+![fourdean](/img/2026/ddd1.jpg)
+
+![fourdean](/img/2026/ddd2.jpg)
+
+![fourdean](/img/2026/ddd3.jpg)
+
+![fourdean](/img/2026/ddd4.jpg)
+
+![fourdean](/img/2026/ddd5.jpg)
+
+![fourdean](/img/2026/ddd6.jpg)
+
+![fourdean](/img/2026/ddd7.jpg)
+
+![fourdean](/img/2026/ddd8.jpg)
+
+## why would you
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/P5P418OOZS)
+
+![fourdean](/img/2026/ddd9.jpg)
+
+![fourdean](/img/2026/ddd10.jpg)
+
+![fourdean](/img/2026/ddd11.jpg)
+
+![fourdean](/img/2026/ddd12.jpg)
+
+![fourdean](/img/2026/ddd13.jpg)
+
+![fourdean](/img/2026/ddd14.jpg)
+
+### i'll add more it's getting late
+
+![fourdean](/img/2026/ddd15.jpg)
+
+![fourdean](/img/2026/ddd16.jpg)
+
+![fourdean](/img/2026/ddd17.jpg)
+
+![fourdean](/img/2026/ddd18.jpg)
+
+![fourdean](/img/2026/ddd19.jpg)
+
+![fourdean](/img/2026/ddd20.jpg)
+
+![fourdean](/img/2026/ddd24.jpg)
+
+### and this is more or less what I tried to read out on friday for those of you who did get there
 
 Dad and I didn't always find it easy to connect. I think part of the reason is that when we looked at each other, we saw a bit too much of ourselves. Same stubbornness. Same way of keeping things to ourselves. Sometimes the same struggles. Always the same sense of humour.
 
@@ -29,9 +127,4 @@ Thanks for the laughs and the lessons that will last
 - love james
 - PS Anouskha says: hyjjjjjjjj hyjjjjjjjj
 
-![fourdee](/img/2026/4d-fuckery-white.webp)
-![fourdee](/img/2026/4d-fuckery-white.webp)
-![fourdee](/img/2026/4d-fuckery-white.webp)
-![fourdee](/img/2026/4d-fuckery-white.webp)
-![fourdee](/img/2026/4d-fuckery-white.webp)
-![fourdee](/img/2026/4d-fuckery-white.webp)
+If you have anything to add hit me up at james@jraymondt.com
