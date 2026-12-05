@@ -1,18 +1,22 @@
 ---
 title: don't grumble, give a whistle
-description: people can see you smile on the phone
+description: Lost in the midnite
 pubDate: 2026-12-04
+updatedDate: 2026-12-05
 heroImage: '/img/2026/dad-dead-dean.jpg'
 tags:
-  - not-coming-in
-  - daily-reflection
   - grief
   - confusion
   - enter-bardo
   - wombles
   - wabi-sabi
-  - Dean Morris
-  - DON QUIXOTE
+  - dean-orris
+  - don-quixote
+  - playhouse
+  - theatre
+  - midnite
+  - black-swan
+
 
 
 ---
@@ -24,8 +28,9 @@ tags:
 Of course I had to get this out of my system at 02:02 shortly before I have to get up before work, but it has been burning a hole in me, much like it burnt something inside me my whole life, as I am sure it did him. I am relieved he is at rest now.
 
 
-That won't stop my way of dealing with it, which is some silliness, sadness and love.
+That won't stop my way of dealing with it, which is silliness, sadness and love.
 
+I re-read [The Alchemist](https://www.paulocoelho.com/product/?isbn=9780062315007) and Dad really was trying to transmute all sorts of shit into gold, sometimes in a very non "work-safe" manner, an experimental spirit if you will.
 
 ![fourdean](/img/2026/ddd0.jpg)
 
@@ -33,39 +38,36 @@ That won't stop my way of dealing with it, which is some silliness, sadness and 
 ![fourdean](/img/2026/dd09.png)
 
 
-### title: "Out Amongst the Walking Wombles" written by womble-junior
-
+### "Out Amongst the Walking Wombles" written by womble-junior
 
 ```
 It's you, me,
-and an old singular croc on every stop.
+and an old singular Croc™ on every stop.
 Should have got off at Melthman,
 instead we're paying full price
 at the Second Ave prosciutto shop.
 
-
 It took a lifetime of searching
 only to find it on our doorstep.
 Sure, it's a bit warm,
-nothing the 10,000 day rule can't fix,
-and enough hot English condiment
-to send us into orbit.
-
+nothing the 10,000 day axe can't fix,
+enough Hot-English condiment
+to send us into low Earth Orbit.
 
 One of my biggest mistakes
-is trying to construct sentences.
+trying to construct sentences.
 They don't make sense,
-and I owe that amazing trait
+nothing does
 to you, and me,
 and him-womble.
 
-
-DEAN "DON QUIXOTE" MORRIS
- An inspiration to many.
- A soul mended in gold;
- The living spirit of wabi-sabi.
- ```
-### some more pictorial evidence of the dad known as a human soul:
+Dean "DON QUIXOTE" Morris
+An inspiration to many.
+A soul mended in experimental gold;
+The living spirit of wabi-sabi.
+```
+ 
+### some more pictorial evidence of the man like wabi-sabi:
 
 
 ![fourdean](/img/2026/ddd21.jpg)
@@ -75,7 +77,7 @@ DEAN "DON QUIXOTE" MORRIS
 ![fourdean](/img/2026/ddd23.jpg)
 
 
-## photographs aye? *nudge nudge*
+## photographs aye?
 
 
 ![fourdean](/img/2026/ddd1.jpg)
@@ -99,10 +101,8 @@ DEAN "DON QUIXOTE" MORRIS
 ![fourdean](/img/2026/ddd8.jpg)
 
 
-## help pay for hosting and a balloon trip into the sun
-
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/P5P418OOZS)
+## help pay for balloon hosting and a server trip into the sun
+[![help pay for hosting and a balloon trip into the sun](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/P5P418OOZS)
 
 
 ![fourdean](/img/2026/ddd9.jpg)
@@ -147,10 +147,9 @@ DEAN "DON QUIXOTE" MORRIS
 ![fourdean](/img/2026/ddd24.jpg)
 
 
-### and this is more or less what I tried to read out on friday for those of you who did get there
+### and this is more or less what I tried to read out on friday for those of you who did no get there, or even if you did and couldn't unstand a word I said.
 
-
-Dad and I didn't always find it easy to connect. I think part of the reason is that when we looked at each other, we saw a bit too much of ourselves. Same stubbornness. Same way of keeping things to ourselves. Sometimes the same struggles. Always the same sense of humour.
+"Dad and I didn't always find it easy to connect. I think part of the reason is that when we looked at each other, we saw a bit too much of ourselves. Same stubbornness. Same way of keeping things to ourselves. Sometimes the same struggles. Always the same sense of humour.
 
 
 I used to look forward to visits with Dad and the rest of the family, so it was very confusing for me when these stopped. But recently, Dad told me how hard it was for him to hand me back at the end of those days. I did not know that growing up. A letter Dad wrote confirmed this. In it, he said he could see how confused I was, and that he was going to stop seeing me. Vicky told me how hard that letter was for him to write. Knowing that helped me understand my father so much more, and I saw how much he struggled. I also felt, in real time, how much he cared when I faced my own struggles.
@@ -163,7 +162,7 @@ This last year, we learnt more about each other than we had in my whole life. Si
 
 
 I understand my father better now, and I think I understand myself better because I got to spend real time with him. We both kept trying, and we connected.
-Thanks for the laughs and the lessons that will last a life time.
+Thanks for the laughs and the lessons that will last a lifetime."
 
 
 - love james
@@ -174,8 +173,10 @@ If you have anything to add hit me up at [james@jraymondt.com](mailto:james@jray
 
 ## why not some music dad would hate, but maybe like too. I don't know, you're telling the story!
 
-<iframe title="deezer-widget" src="https://widget.deezer.com/widget/dark/playlist/15958911963" width="100%" height="320" frameborder="0" allowtransparency="true" allow="encrypted-media; clipboard-write"></iframe>
+<iframe title="Music Dad would hate, but maybe like too" src="https://widget.deezer.com/widget/dark/playlist/15958911963" width="100%" height="320" style="border:0" loading="lazy" allow="encrypted-media; clipboard-write"></iframe>
 
-## Thank you for everyone who turned up and helped, Grandma and the Family especially.
+The music here is not condoned by the lost. Something I assembled, you can add music you think he would have liked.
 
-Love James
+## Thank you to everyone who turned up and helped, Grandma and the Family especially.
+
+💚 James 🫰
